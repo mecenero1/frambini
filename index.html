@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Frambini — малина в бельгийском шоколаде</title>
+  <meta name="description" content="Малина, земляника, жимолость и банан в шоколаде. Выберите свой вкус Frambini, узнайте, как подать десерт и где его купить.">
+  <meta name="theme-color" content="#ffcbdd">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Frambini — малина в бельгийском шоколаде">
+  <meta property="og:description" content="Девять вкусов Frambini. Раскуси ягоду и выбери свою баночку.">
+  <meta property="og:image" content="https://mecenero1.github.io/frambini/art/preview.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1200">
+  <meta property="og:image:alt" content="Баночка Frambini на ладони и малина в шоколаде">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/webp" href="art/berry.webp">
+  <link rel="preload" href="type/vollkorn-max.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="type/golostext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="art/studio/dark-s.webp"
+        imagesrcset="art/studio/dark-s.webp 720w, art/studio/dark.webp 1122w"
+        imagesizes="(max-width:760px) min(50vw,280px), min(26vw,470px)" fetchpriority="high">
+  <link rel="stylesheet" href="style.css?motion=4">
+  <link rel="stylesheet" href="extras.css">
+  <script defer src="app.js?motion=4"></script>
+</head>
+<body id="top">
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-6 10-8 12C9.7 20 4 14.8 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.85"/></g></symbol>
+  <symbol id="star" viewBox="0 0 50 58"><path d="M25 2C23 17 20 26 3 28.5c15 2.2 20 10 22 27.5 2-17 6.5-25 22-27.5C30.5 25 27 16 25 2Z" stroke="currentColor" stroke-width="3.3" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="twinkle" viewBox="0 0 50 58"><path d="M24.6 0C22 19 18 25 0 28c18.5 2 22 10 25 30 3-19 6-27 25-30C32 26 27 18 24.6 0Z" fill="currentColor"/></symbol>
+  <symbol id="rays" viewBox="0 0 78 66"><g fill="currentColor"><path d="M7.4 36.2C3.2 34.8-2.8 2.6 4.1.8c7.7-2 6.7 26.4 5.3 33.2-.3 1.4-.7 2.7-2 2.2Z"/><path d="M26.9 43.8c-5.7-2 13.9-41 19.8-37 7 4.7-15.5 38.6-19.8 37Z"/><path d="M39 61.2c-2-3.1 33.7-24.2 36.9-16.6 3.5 8.3-33.8 21.3-36.9 16.6Z"/></g></symbol>
+  <symbol id="heartline" viewBox="0 0 77 68"><path fill="none" stroke="currentColor" stroke-width="5.3" stroke-linejoin="round" stroke-linecap="round" d="M39 62C27 49 1.4 33 4 16.8 7-1 27.5 3 37 25 42 5 64-5 72 12c8 17-17 35-33 50Z"/></symbol>
+  <symbol id="swoosh" viewBox="0 0 339 33"><path fill="currentColor" d="M2 23C61 1 253-7 331 13c8 2 11 8 2 7C229 8 101 11 9 30c-7 1-13-4-7-7Z"/><path fill="currentColor" d="M88 28c52-10 159-17 204-9 5 1 8 3 1 4-54-4-145 1-204 10-9 1-8-4-1-5Z"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="zoom" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"><circle cx="10.25" cy="10.25" r="7.5"/><path d="m15.8 15.8 5.5 5.5M7 10.25h6.5M10.25 7v6.5"/></g>
+  </symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="jar" viewBox="0 0 36 38">
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+      <path d="M2 7C1.5 1 33.5 1 34 7c.5 6-32 6-32 0Zm0 .5.5 5C3 18 33 18.5 33.7 13l.3-6M5 15 7.3 31c.4 5.5 21 5.5 21.5 0L31 15"/>
+      <path d="m7.6 10 .4 5.3m4.5-4 .2 4.8m5.4-4.6v4.8m5.4-5.1-.1 5 M29 10l-.4 5"/>
+      <path d="M18 29c-3-1.6-7-5-4.5-7.5 1.4-1.3 3.3-.9 4.5 1.1 1-2.2 3.4-2.6 4.7-1 2.3 2.9-2 5.8-4.7 7.4Z" fill="currentColor" stroke-width="1"/>
+    </g>
+  </symbol>
+  <symbol id="snow" viewBox="0 0 48 48">
+    <g fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+      <path id="crystal" d="M24 3v16m-6-12 6 6 6-6"/>
+      <use href="#crystal" transform="rotate(60 24 24)"/><use href="#crystal" transform="rotate(120 24 24)"/>
+      <use href="#crystal" transform="rotate(180 24 24)"/><use href="#crystal" transform="rotate(240 24 24)"/><use href="#crystal" transform="rotate(300 24 24)"/>
+      <path d="M24 18.5 29 21v6l-5 2.5-5-2.5v-6Z"/>
+    </g>
+  </symbol>
+  <symbol id="pod" viewBox="0 0 48 48">
+    <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2.35">
+      <path d="M28 6c-8-4-18 5-21 13-2.7 6.7-2 14-2.2 19.8 9.5-.7 16-4.1 22.2-12C32 20 34.8 11 28 6ZM5 38C7 28 14 12 27 6m-21 32C15 32 26 19 29 7m-1-.8 2-4 4 2-3 4"/>
+      <path d="M31.8 13c6.1 3.2 9.6 9.5 10 16.8.2 5-1.6 8.6-2.3 13-7.9-2.2-14-4-18-10.3m18 10.1c.3-7.5-3.1-20.2-8-24m7 23c-6-4.8-9-10-11.4-14.6"/>
+    </g>
+  </symbol>
+  <symbol id="bramble" viewBox="0 0 48 48">
+    <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2.5">
+      <path d="M26 14C24 7 15 3 10 6q1 7 10 9m6-1c0-7 11-7 14-4q-3 6-12 6m-2-2q2-9 7-11"/>
+      <path d="M26 15c-7-5-14-2-14 3-6 0-9 7-5 11-1 5 1 9 6 10 2 6 9 7 13 3 6 2 11-3 11-8q8-5 2-12c0-6-7-10-13-7Z"/>
+      <path d="M12 18q3-1 6 3c1-8 12-8 12 0 4-2 7-1 9 1M7 29q3-4 8-1c-1-3 0-5 3-7 1 7 12 7 12 0 3 3 3 6 1 9q3-3 9-1m-25-1q2 6 8 4 5 4 8-2M13 39c-1-5 3-8 4-8m6 1q-2 6 3 10m11-8q-8 5-7-3"/>
+    </g>
+  </symbol>
+  <symbol id="magic" viewBox="0 0 36 36">
+    <path d="M14 5c1.4 10.5 3.1 13 12 14-8.6 1-10.6 4.1-12 14C12.8 23.2 10.5 20.2 2 19 10.4 17.4 12.5 14.8 14 5Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M27 0q1 7 7 8-6 1-7 8-1-7-7-8 6-1 7-8Zm1 23q1 5 5.5 6-4.5.5-5.5 6-1-5-5-6 4-1 5-6Z" fill="currentColor"/>
+  </symbol>
+</svg>
+<a class="skip" href="#flavours">К выбору вкуса</a>
+<header class="header">
+  <div class="wrap head-row">
+    <a class="wordmark" href="#top" aria-label="Frambini, на главную"></a>
+    <nav id="nav" aria-label="Главное меню">
+      <a href="#flavours">Вкусы</a>
+      <a href="#benefits">О десерте</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="pill buy" href="#shops" data-stores><svg aria-hidden="true"><use href="#pin"/></svg>Где купить</a>
+    <button class="burger" aria-controls="nav" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+<section class="hero" aria-labelledby="headline">
+  <div class="hero-main">
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1 id="headline"><span>Раскуси<img class="hero-drawing" alt="" src="art/berry.webp" width="423" height="460"></span>
+          <span>вкус <span class="under">жизни<svg aria-hidden="true"><use href="#swoosh"/></svg></span></span>
+        </h1>
+        <p>Целая малина в&nbsp;двух слоях<br>бельгийского шоколада</p>
+        <div class="hero-actions">
+          <a class="pill primary" href="#flavours"><svg aria-hidden="true"><use href="#jar"/></svg>Все вкусы</a>
+          <button type="button" class="quiz-link" data-quiz="start" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#magic"/></svg><span>Тест на вкус</span></button>
+        </div>
+      </div>
+    </div>
+    <div class="stage">
+      <img class="palm" src="art/hand.webp" alt="" width="2172" height="465" fetchpriority="high">
+      <button class="hero-product" aria-haspopup="dialog" type="button" aria-label="Открыть описание малины в белом и тёмном шоколаде" data-product="dark">
+        <img src="art/studio/dark-s.webp" srcset="art/studio/dark-s.webp 720w, art/studio/dark.webp 1122w"
+             sizes="(max-width:760px) min(50vw,280px), min(26vw,470px)" width="1122" height="1402" fetchpriority="high" alt="Бордовая баночка Frambini с малиной в белом и тёмном шоколаде">
+      </button>
+      <button class="float float-c" aria-label="Раскусить ягоду" aria-pressed="false">
+        <img src="art/studio/shell.webp" alt="" width="300" height="306">
+        <img src="art/studio/slice.webp" alt="" width="300" height="287">
+        <span aria-hidden="true">Хрусть!</span>
+      </button>
+      <div aria-hidden="true" class="accents">
+        <img class="float float-a" src="art/studio/choco.webp" width="591" height="587" alt="">
+        <img class="float float-b" src="art/studio/heart.webp" width="598" height="585" alt="">
+        <svg class="pop"><use href="#rays"/></svg>
+        <svg class="s1"><use href="#star"/></svg>
+        <svg class="s2"><use href="#twinkle"/></svg>
+        <svg class="s3"><use href="#star"/></svg>
+        <svg class="s4"><use href="#twinkle"/></svg>
+        <svg class="s5"><use href="#heartline"/></svg>
+      </div>
+    </div>
+  </div>
+  <div class="ribbon">
+    <div class="ribbon-waves" aria-hidden="true"></div>
+    <p class="sr">Ручной отбор ягод. Бельгийский шоколад. Шоковая заморозка.</p>
+  </div>
+</section>
+<section id="benefits" class="benefits wrap" aria-label="Как делают Frambini">
+  <article class="fact ice">
+    <div class="fact-art" aria-hidden="true">
+      <img src="art/frost.webp" width="520" height="492" alt="" loading="lazy">
+      <svg class="shine"><use href="#star"/></svg>
+      <svg class="shine small"><use href="#twinkle"/></svg>
+    </div>
+    <div class="fact-icon" aria-hidden="true"><svg><use href="#snow"/></svg></div>
+    <div class="fact-copy">
+      <h2>Шоковая<br>заморозка</h2>
+      <p>Так ягоды сохраняют свой вкус. Храни при&nbsp;−18&nbsp;°C.</p>
+    </div>
+    <div id="ice-info" hidden class="fact-more">
+      <h3>Сколько хранить?</h3>
+      <p>Закрытую баночку — 12&nbsp;месяцев при&nbsp;−18&nbsp;°C. После вскрытия — до&nbsp;72&nbsp;часов при&nbsp;+2…+6&nbsp;°C.</p>
+    </div>
+    <button class="fact-toggle" aria-expanded="false" aria-controls="ice-info" aria-label="Подробнее о заморозке"><svg aria-hidden="true"><use href="#plus"/></svg></button>
+  </article>
+  <article class="fact cocoa">
+    <div class="fact-art" aria-hidden="true">
+      <img src="art/pieces.webp" width="485" height="520" alt="" loading="lazy">
+      <svg class="shine"><use href="#rays"/></svg>
+    </div>
+    <div class="fact-icon" aria-hidden="true"><svg><use href="#pod"/></svg></div>
+    <div class="fact-copy">
+      <h2>Натуральный<br>шоколад</h2>
+      <p>Бельгийский шоколад без&nbsp;заменителей и&nbsp;консервантов.</p>
+    </div>
+    <div id="cocoa-info" hidden class="fact-more">
+      <h3>Два слоя</h3>
+      <p>В&nbsp;классическом десерте под хрустящим слоем молочного шоколада прячется нежный белый.</p>
+    </div>
+    <button class="fact-toggle" aria-expanded="false" aria-controls="cocoa-info" aria-label="Подробнее о шоколаде"><svg aria-hidden="true"><use href="#plus"/></svg></button>
+  </article>
+  <article class="fact picked">
+    <div class="fact-art" aria-hidden="true">
+      <img src="art/branch.webp" width="438" height="520" alt="" loading="lazy">
+      <svg class="shine"><use href="#heartline"/></svg>
+    </div>
+    <div class="fact-icon" aria-hidden="true"><svg><use href="#bramble"/></svg></div>
+    <div class="fact-copy">
+      <h2>Ручной<br>отбор ягод</h2>
+      <p>Отбираем малину вручную. Внутри каждой конфеты — целая ягода.</p>
+    </div>
+    <div id="picked-info" hidden class="fact-more">
+      <h3>Ягода за ягодой</h3>
+      <p>У&nbsp;малины — яркая кислинка, у&nbsp;земляники — лесной аромат, а&nbsp;у&nbsp;жимолости — лёгкая терпкость.</p>
+    </div>
+    <button class="fact-toggle" aria-expanded="false" aria-controls="picked-info" aria-label="Подробнее об отборе ягод"><svg aria-hidden="true"><use href="#plus"/></svg></button>
+  </article>
+</section>
+<section class="catalog" id="flavours" aria-labelledby="flavour-title">
+  <div class="wrap">
+    <h2 id="flavour-title" class="with-doodles"><img src="art/cup.webp" width="442" height="460" loading="lazy" alt="">Наши вкусы<img src="art/bar.webp" width="382" height="460" loading="lazy" alt=""></h2>
+    <div class="filter" role="group" aria-label="Показать вкусы по ингредиенту">
+      <button aria-pressed="true" data-filter="Все">Все</button>
+      <button aria-pressed="false" data-filter="Малина">Малина</button>
+      <button aria-pressed="false" data-filter="Земляника">Земляника</button>
+      <button aria-pressed="false" data-filter="Жимолость">Жимолость</button>
+      <button aria-pressed="false" data-filter="Банан">Банан</button>
+    </div>
+    <div class="shelf" role="region" aria-label="Вкусы Frambini" aria-roledescription="карусель">
+      <div class="rail" id="rail"><noscript>Все вкусы есть на <a href="https://frambini.ru/">сайте Frambini</a>.</noscript></div>
+      <div class="rail-controls">
+        <button class="circle prev" aria-label="Предыдущие вкусы" aria-controls="rail"><svg aria-hidden="true"><use href="#chev"/></svg></button>
+        <div class="track" aria-hidden="true"><div></div></div>
+        <button class="circle next" aria-label="Следующие вкусы" aria-controls="rail"><svg aria-hidden="true"><use href="#chev"/></svg></button>
+      </div>
+      <p class="sr" id="filter-result" aria-live="polite"></p>
+    </div>
+    <div class="invitation">
+      <div class="invite-art" aria-hidden="true">
+        <svg><use href="#rays"/></svg>
+        <img src="art/treat.webp" width="520" height="426" alt="" loading="lazy">
+      </div>
+      <div class="invite-text">
+        <h3>Какой вкус твой?</h3>
+        <p>Ответь на два вопроса, и мы подберём тебе баночку.</p>
+      </div>
+      <button class="pill" data-quiz="start" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#magic"/></svg>Пройти тест</button>
+    </div>
+  </div>
+</section>
+<section id="about" aria-labelledby="about-title" class="inside">
+  <div class="wrap inside-grid">
+    <div class="inside-text">
+      <h2 id="about-title">Что внутри<span>?</span></h2>
+      <p>От кислинки малины до горчинки какао. Нажми на&nbsp;любую точку, чтобы узнать о&nbsp;каждом слое.</p>
+      <div class="layers" aria-label="Слои Frambini" role="group">
+        <button data-layer="0" aria-pressed="true">Малина</button>
+        <button data-layer="1" aria-pressed="false">Белый шоколад</button>
+        <button data-layer="2" aria-pressed="false">Тёмный шоколад</button>
+      </div>
+      <p class="layer-copy" aria-live="polite">В сердцевине — целая ягода. Малину отбирают вручную и быстро замораживают, чтобы сохранить её вкус и лёгкую кислинку.</p>
+    </div>
+    <div class="anatomy" data-active="0">
+      <svg class="shine" aria-hidden="true"><use href="#star"/></svg>
+      <img src="art/studio/core-s.webp" srcset="art/studio/core-s.webp 720w, art/studio/core.webp 1254w"
+           sizes="(max-width:760px) min(74vw,398px), min(37vw,655px)" width="1254" height="1254" loading="lazy" decoding="async" alt="Малина в разрезе. Вокруг ягоды белый шоколад, снаружи тёмный.">
+      <button class="spot point-a" data-layer="0" aria-pressed="true" aria-label="Узнать о малине"></button>
+      <button class="spot point-b" data-layer="1" aria-pressed="false" aria-label="Узнать о белом шоколаде"></button>
+      <button class="spot point-c" data-layer="2" aria-pressed="false" aria-label="Узнать о тёмном шоколаде"></button>
+      <svg class="shine2" aria-hidden="true"><use href="#twinkle"/></svg>
+    </div>
+  </div>
+</section>
+<section class="serving" aria-labelledby="serve-title">
+  <div class="wrap serve-grid">
+    <div class="serve-shot">
+      <img src="art/studio/serve-s.webp" srcset="art/studio/serve-s.webp 720w, art/studio/serve.webp 1254w"
+           sizes="(max-width:760px) min(78vw,446px), min(39vw,680px)" loading="lazy" decoding="async" width="1254" height="1254" alt="Открытая баночка Frambini с ягодами в шоколаде">
+      <svg class="pop" aria-hidden="true"><use href="#rays"/></svg>
+      <img class="bowl" src="art/bowl.webp" loading="lazy" alt="" width="450" height="456">
+    </div>
+    <div class="serve-text">
+      <h2 id="serve-title">С хрустом<br>или понежнее?</h2>
+      <p><strong>Сразу из морозилки</strong>Шоколад звонко хрустит, а&nbsp;малина внутри остаётся ледяной, как ягодный сорбет.</p>
+      <p><strong>После короткой паузы</strong>Оставь десерт в&nbsp;холодильнике при температуре от&nbsp;+2 до&nbsp;+6&nbsp;°C не&nbsp;дольше чем на&nbsp;час. Ягода станет мягче и&nbsp;сочнее.</p>
+    </div>
+  </div>
+</section>
+<section id="faq" class="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <h2 id="faq-title">Частые вопросы</h2>
+    <div class="questions">
+      <details>
+        <summary>Как хранить Frambini?</summary>
+        <p>Держи закрытую баночку в морозильной камере при −18&nbsp;°C. Срок хранения при этой температуре — 12&nbsp;месяцев. Точная дата указана на упаковке.</p>
+      </details>
+      <details>
+        <summary>Сколько хранится открытая баночка?</summary>
+        <p>После вскрытия храни десерт в холодильнике при температуре от&nbsp;+2 до&nbsp;+6&nbsp;°C не дольше 72&nbsp;часов. Сверься с рекомендациями на своей упаковке.</p>
+      </details>
+      <details>
+        <summary>Есть ли вкус без сахара?</summary>
+        <p>Да, это малина в белом и молочном шоколаде без сахара. Для сладости в шоколад добавляют мальтитол. <button data-product="lite" class="text-btn">Посмотреть баночку</button></p>
+      </details>
+      <details>
+        <summary>Как стать партнёром Frambini?</summary>
+        <p>Для магазинов и дистрибьюторов есть <a href="https://frambini.ru/wholesale" target="_blank" rel="noopener">форма оптовой заявки</a>. Предложения по&nbsp;совместным проектам можно отправить через <a href="https://frambini.ru/cooperation" target="_blank" rel="noopener">раздел сотрудничества</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="shop" id="shops" aria-labelledby="shops-title">
+  <div class="shop-scene" aria-hidden="true">
+    <img class="spoon-hand" src="art/hand.webp" alt="" loading="lazy" width="2172" height="465">
+    <img class="mini-cup" src="art/cup.webp" alt="" loading="lazy" width="442" height="460">
+    <img class="mini-berry" src="art/berry.webp" alt="" loading="lazy" width="423" height="460">
+    <img class="mini-bar" src="art/bar.webp" alt="" loading="lazy" width="382" height="460">
+    <svg class="mini-love"><use href="#heartline"/></svg>
+    <svg class="mini-star"><use href="#star"/></svg>
+    <svg class="mini-pop"><use href="#rays"/></svg>
+  </div>
+  <h2 id="shops-title">Где купить?</h2>
+  <p>Ищи Frambini в&nbsp;отделе замороженных десертов<br>или заказывай с&nbsp;доставкой.</p>
+  <a class="pill primary" href="https://frambini.ru/buy" data-stores><svg aria-hidden="true"><use href="#pin"/></svg>Выбрать магазин</a>
+</section>
+</main>
+<footer id="contacts">
+  <div class="wrap">
+    <div class="footer-row">
+      <a href="#top" class="wordmark" aria-label="Frambini, вернуться наверх"></a>
+      <div class="foot-contacts">
+        <a href="tel:+79264420744">+7 926 442-07-44</a>
+        <a href="mailto:info@frambini.ru">info@frambini.ru</a>
+        <a href="https://t.me/frambini" rel="noopener" target="_blank">Telegram</a>
+      </div>
+      <a href="https://frambini.ru/wholesale" target="_blank" rel="noopener" class="pill outline">Стать партнёром</a>
+    </div>
+    <div class="legal">
+      <span>© ООО «Фрамбини»</span>
+      <a href="https://frambini.ru/privacy" target="_blank" rel="noopener">Политика конфиденциальности</a>
+      <a href="https://frambini.ru/oferta" target="_blank" rel="noopener">Оферта</a>
+      <a href="https://frambini.ru/cookie" target="_blank" rel="noopener">Файлы cookie</a>
+      <a href="https://frambini.ru/cooperation" target="_blank" rel="noopener">Сотрудничество</a>
+    </div>
+  </div>
+</footer>
+<dialog id="modal" aria-labelledby="modal-title">
+  <button class="circle dismiss" aria-label="Закрыть" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+  <div class="dialog-body"></div>
+</dialog>
+<dialog id="photo" aria-label="Упаковка крупным планом">
+  <button type="button" class="circle photo-close" aria-label="Закрыть фото" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+  <img alt="">
+</dialog>
+</body>
+</html>
