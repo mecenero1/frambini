@@ -32,6 +32,24 @@
   <link rel="stylesheet" href="style.css?motion=4">
   <link rel="stylesheet" href="extras.css">
   <script defer src="app.js?motion=4"></script>
+  <style>
+    .project-note {
+      max-width: 57rem;
+      margin-inline: auto;
+      padding-bottom: clamp(24px, 2.4vw, 42px);
+      color: #f2b8cd;
+      font-size: clamp(.8125rem, .94vw, .9375rem);
+      line-height: 1.55;
+      font-weight: 400;
+      letter-spacing: normal;
+      text-align: center;
+      text-wrap: balance;
+      overflow-wrap: anywhere;
+    }
+    @media (max-width: 760px) {
+      footer .legal { padding-bottom: 19px }
+    }
+  </style>
 </head>
 <body id="top">
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -314,6 +332,7 @@
       <a href="https://frambini.ru/cookie" target="_blank" rel="noopener">Файлы cookie</a>
       <a href="https://frambini.ru/cooperation" target="_blank" rel="noopener">Сотрудничество</a>
     </div>
+    <p class="project-note">Данный проект создан по личной инициативе в демонстрационных целях. Он не является официальным сайтом Frambini и не согласован с представителями бренда. Все товарные знаки принадлежат их правообладателям.</p>
   </div>
 </footer>
 <dialog id="modal" aria-labelledby="modal-title">
